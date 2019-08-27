@@ -44,9 +44,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Determine our roles: tech leader, designer, backend and frontend developers, marketing person(?) and so on
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Roles-In-The-Team
 
 1. Decide how much time in total everybody is going to spend on creating this app
 
