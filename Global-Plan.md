@@ -19,8 +19,8 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 1. Describe the app you want to build and use
 
    **Guseyn**: Application that help you to manage and predict your expenses on different bank accounts in 
-               different currencies and allows you to see how much you gonna save according to your expenses 
-               plans.
+               different currencies and allows you to see how much you gonna save money according to your expenses 
+               plans and see the number that represents your savings.
 
    **Gleb**: 
 
