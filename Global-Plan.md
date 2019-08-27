@@ -35,6 +35,8 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
    **Gleb**:
 
 1. Create a list of risks (put here just link to it)
+   
+   Template: https://github.com/And-Another-One/zero-waste-project-setup/wiki/_new
 
    **Guseyn**:
 
