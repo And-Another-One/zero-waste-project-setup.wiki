@@ -1,5 +1,5 @@
 ## As a user,
-----------------------
+
 1. I want to have access to my account from different devices(laptop, mobile device) via google account
 1. I would like to have a chart with an accumulated total value of my deposit in all accounts for specified currency using up-to-date currency rate and date frame
 1. I would like to update state of my accounts: add/remove income/withdrawal/spending
@@ -12,7 +12,6 @@
 1. I want to secure all sensitive information
 1. I want to see comfy and simple design (not material please)
 1. I would like to see up-to-date information about currency
-----------------------
 
 ## As a developer,
 
