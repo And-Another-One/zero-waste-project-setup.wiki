@@ -54,40 +54,30 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Determine what kinda devices we are going to support for the first release
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Supported-Devices-and-Browsers
 
 1. Determine a stack of technologies
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Stack-of-technologies
 
 1. Determine tech details, such as where we are going deploy our app, what kinda architecture we are going to use, and where we are going to store docs (links)
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Architecture-Details
 
 1. Create an architecture for the app (links to schemes and graphs)
 
-   **Tech leader**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Architecture
 
 1. Create a set of tasks that we need to solve to create the app(s)
 
    P.S. If we are going to create the app for mobile devices and desktop, we need to create several set of task (if we are going to use different repos, which is preferable)
 1. Create a schedule (links)
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Schedule
 
 1. Determine rules of development process like how are we going to work, where are we going to hold our code, etc. (links)
 
-   **Guseyn**:
-
-   **Gleb**:
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Development-Process-Rules
 
 1. Create a pipeline for the app
 
