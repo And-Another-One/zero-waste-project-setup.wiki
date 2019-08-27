@@ -14,11 +14,13 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Determine our common agreed motivations (put link here)
 
-   prev point with + signs
+   https://github.com/And-Another-One/zero-waste-project-setup/wiki/Motivations-(common)
 
 1. Describe the app you want to build and use
 
-   **Guseyn**: 
+   **Guseyn**: Application that help you to manage and predict your expenses on different bank accounts in 
+               different currencies and allows you to see how much you gonna save according to your expenses 
+               plans.
 
    **Gleb**: 
 
