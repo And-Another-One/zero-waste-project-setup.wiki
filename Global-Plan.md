@@ -20,7 +20,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Guseyn**: Application that helps you to manage and predict your expenses on different bank accounts in 
                different currencies and allows you to see how much you gonna save money according to your expenses 
-               plans and see the number that represents your savings.
+               plans and incomes and see the number that represents your savings.
 
    **Gleb**: 
 
