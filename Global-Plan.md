@@ -22,7 +22,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
                different currencies and allows you to see how much you gonna save money according to your expenses 
                plans and incomes and see the number that represents your savings.
 
-   **Gleb**: 
+   **Gleb**: Application that helps to aggregate your accounts information in different currencies and to analyse total profit of your operations, e.g. expected/actual spendings, exchanges. I want to use it as a planning tool and as a reporting widget at the same time.
 
 1. Decide what kinda features we are going to have in the first release
 
@@ -42,6 +42,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Gleb**:
 
+
 1. Determine our roles: tech leader, designer, backend and frontend developers, marketing person(?) and so on
 
    https://github.com/And-Another-One/zero-waste-project-setup/wiki/Roles-In-The-Team
@@ -50,7 +51,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
    **Guseyn**:
 
-   **Gleb**:
+   **Gleb**: - AsyncTree does not provide necessary flexibility which leads to reducing of some major features. 
 
 1. Determine what kinda devices we are going to support for the first release
 
