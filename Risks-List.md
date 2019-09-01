@@ -1,6 +1,6 @@
 
 | Risk Description | Reporter | Importance (from 1: not very important to 5: very important) | Estimated Probability(%) | Reporter's Solution | Agreed Solution (`+` if it equals to Reporter's Solution)
-| ------ | -----------| ----------- | ----------- | ----------- |
+| ------ | -----------| ----------- | ----------- | ----------- | ----------- | ----------- |
 | AsyncTree does not provide necessary flexibility which leads to reducing some major features | Gleb ||||
 | There's existing application in the market with described features we're looking for | Gleb ||||
 | Development stage takes more time than 50% of estimated amount | Gleb ||||
