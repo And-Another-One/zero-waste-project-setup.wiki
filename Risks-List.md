@@ -7,5 +7,5 @@
 | Model (database, application architecture) described in the beginning contains architecture gap which leads to reworking a half of already implemented parts | Gleb |1||||
 | One of the partners needs to take a break for 2-3 weeks | Gleb |1||||
 | One of the partners ignores discussions, avoids Github issues and doesn't seem to be in | Gleb |1||||
-| One of the partners wants to quite | Gleb |1||||
+| One of the partners wants to quit | Gleb |1||||
  
