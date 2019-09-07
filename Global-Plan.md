@@ -30,7 +30,7 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 
 1. Create a final model of the app (without visual design)
 
-   **Guseyn**:
+   **Guseyn**: https://guseyn.com/html/demo/zero-waste/pages.html
 
    **Gleb**:
 
