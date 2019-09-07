@@ -1,5 +1,5 @@
 1. My accounts (name, amount, currency): edit, add, delete
-1. Operation for account: add money(amount), withdrawal money(amount), change current amount(amount), exchange 1. between accounts(amount, rate, acc1, acc2), undo last operation
+1. Operation for account: add money(amount), withdrawal money(amount), change current amount(amount), exchange between accounts(amount, rate, acc1, acc2), undo last operation
 1. My total amount (amount1, amount2, ..., currency) for today
 1. My total amount for period (amount1, amount2, ..., period, currency) => chart
 1. My amount on account in specified different currency (amount, account currency, specified different currency)
