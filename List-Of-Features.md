@@ -9,6 +9,6 @@
 1. Google Oauth
 1. List of currency rates for today (list of account currencies)
 1. Expenses plans(name, start date: from which I start applying an expense plan, end date: to which I finish applying an expense plan, items(name, amount), total); items help me to calculate predicted total expenses for some period in the future
-1. List of incomes(name, amount, period)
+1. List of incomes(name, amount, period(monthly, annually, weekly))
 1. Calculated amount of money which I am going to save for the specified period in the specified currency according to my expenses plans and incomes (startDate, endDate, currency, expenses plans, incomes)
 1. Chart that show the difference between the number from prev point and the real savings in specified currency for specified period (reality saving, expected saving, startDate, endDate, currency)
