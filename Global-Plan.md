@@ -29,10 +29,13 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
    https://github.com/And-Another-One/zero-waste-project-setup/wiki/List-Of-Features
 
 1. Create a final model of the app (without visual design)
-
-   **Guseyn**: https://guseyn.com/html/demo/zero-waste/pages.html
-
-   **Gleb**:
+   
+   * First snapshots: (Guseyn: https://guseyn.com/html/demo/zero-waste/pages.html, Gleb: put link here)
+   * Consider each other's prototypes
+   * Make a meeting with *prepared* questions
+   * Write down all answers
+   * Decide what path to choose
+   * Create common prototype
 
 1. Create a list of risks (put here just link to it)
    
