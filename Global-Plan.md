@@ -31,10 +31,10 @@ If you agree, just put `+1`. if step in this plan is done, we will pust `(done)`
 1. Create a final model of the app (without visual design)
    
    * First snapshots: (Guseyn: https://guseyn.com/html/demo/zero-waste/pages.html, Gleb: put link here)
-   * First snapshots descriptions: (Guseyn: , Gleb: put link here)
+   * First snapshots descriptions: (Guseyn:, Gleb: )
    * Consider each other's prototypes
      * Prepare question about features that you would like to see in your model but you don't see them in other 
-       model or it work there not like you expected, or you don't know how it works there.
+       model or it works there not like you expected, or you don't know how it works there.
      * Emphasize the good things from other model and make a list of them
      * Emphasize bad things which are not acceptable for you and make a list of them as well
      * 
